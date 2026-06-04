@@ -94,7 +94,7 @@ def process_single_video(video_path, bbox_dir, output_dir, motion_extractor, dev
             cap.release()
             return False
             
-        extended_avg_bbox = extend_bbox_custom([avg_bbox], extend_left_right=0.2, extend_bottom=0.4)[0]
+        extended_avg_bbox = extend_bbox_custom([avg_bbox], extend_left_right=0.1, extend_bottom=0.2)[0]
         
         x1, y1, x2, y2 = extended_avg_bbox
         width = x2 - x1
